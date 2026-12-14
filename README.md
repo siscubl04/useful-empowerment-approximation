@@ -34,6 +34,6 @@ almost as good as when using the true value of empowerment.
   author = {Badia-Laguillo, Francisco and Tormos, Adrian and Alvarez-Napagao, Sergio and Gimenez-Abalos, Victor},
   year   = {2026},
   note   = {Preprint},
-  url    = {https://github.com/<user>/useful-empowerment-approximation}
+  url    = {https://github.com/siscubl04/useful-empowerment-approximation}
 }
 ```
